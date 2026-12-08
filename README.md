@@ -4,10 +4,17 @@
 
 **An interactive Power BI dashboard designed to explore vehicle order data, analyze sales performance, understand product trends, and uncover business insights through dynamic data visualizations.**
 
-[![Power BI](https://img.shields.io/badge/Power%20BI-F1C40F?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
-[![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/en-us/microsoft-365/excel)
-[![Data Analytics](https://img.shields.io/badge/Data%20Analytics-2C3E50?style=for-the-badge)](https://github.com/)
-[![Business Intelligence](https://img.shields.io/badge/Business%20Intelligence-3498DB?style=for-the-badge)](https://github.com/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Live%20Dashboard-red?style=for-the-badge&logo=streamlit)](https://streamlit.io/)
+[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?style=for-the-badge&logo=powerbi)](https://powerbi.microsoft.com/)
+[![Data Analytics](https://img.shields.io/badge/Data-Analytics-blue?style=for-the-badge)](https://github.com/)
+
+---
+
+## 🚀 Live Dashboard
+
+Explore the interactive dashboard online:
+
+### [👉 Click Here to View Vehicle Orders Dashboard](https://vehicle-orders-dashboard-fzbxreqnu5appmq7db5qget.streamlit.app/)
 
 ---
 
@@ -35,7 +42,7 @@ The main objectives of this project are:
 The Power BI report contains multiple analytical sections:
 
 | **Dashboard / Analysis** | **Description** |
-|---|---|
+| ---------------------------- | --------------------------------------------------------------------------------------------- |
 | Sales Overview | Provides an overview of sales performance through interactive visualizations and key metrics. |
 | Product & Deal Size Analysis | Explores product line performance and deal size distribution. |
 | Geographic Sales Analysis | Analyzes sales distribution across different geographical locations. |
@@ -46,27 +53,32 @@ The Power BI report contains multiple analytical sections:
 ## 🔍 Key Areas of Analysis
 
 ### 1. Sales Performance
+
 - Overall sales performance.
 - Sales distribution and trends.
 - Comparison of sales across different categories.
 
 ### 2. Product & Deal Size Analysis
+
 - Product line performance.
 - Deal size distribution.
 - Comparison of product categories.
 
 ### 3. Geographic Sales Analysis
+
 - Country-wise sales distribution.
 - State and province-level analysis.
 - City-level sales exploration.
 - Geographic performance comparisons.
 
 ### 4. Customer Analysis
+
 - Customer distribution.
 - Customer-level order information.
 - Customer-related sales patterns.
 
 ### 5. Time-Based Analysis
+
 - Year-wise sales trends.
 - Date-based comparisons.
 - Time intelligence calculations using DAX.
@@ -74,7 +86,7 @@ The Power BI report contains multiple analytical sections:
 ## 🧰 Tools & Technologies
 
 | **Tool / Technology** | **Purpose** |
-|---|---|
+| --------------------- | -------------------------------------------- |
 | Microsoft Power BI | Dashboard development and data visualization |
 | Microsoft Excel | Dataset management and data handling |
 | Power Query | Data preparation and transformation |
@@ -111,6 +123,7 @@ Vehicle-Orders-Dashboard/
 6. Review the sales, product, customer, and geographic analysis.
 
 **Requirements:**
+
 - Microsoft Power BI Desktop.
 - Compatible dataset files if the report requires a data refresh.
 
@@ -132,6 +145,7 @@ Aspiring Data Analyst | Data Analytics Enthusiast
 
 - GitHub: [@Daksh51-d](https://github.com/Daksh51-d)
 - Project Repository: [Vehicle-Orders-Dashboard](https://github.com/Daksh51-d/Vehicle-Orders-Dashboard)
+- Live Dashboard: [Streamlit Application](https://vehicle-orders-dashboard-fzbxreqnu5appmq7db5qget.streamlit.app/)
 
 ---
 
