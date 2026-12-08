@@ -1642,7 +1642,7 @@ with tabs[4]:
             np.sqrt(map_data["Revenue"].clip(lower=0))
         )
 
-        fig = px.scatter_mapbox(
+        fig = px.scatter_map(
 
             map_data,
 
@@ -1684,7 +1684,7 @@ with tabs[4]:
 
             title="Country-wise Revenue Distribution",
 
-            mapbox_style=selected_map_style
+            map_style=selected_map_style
 
         )
 
@@ -1707,7 +1707,7 @@ with tabs[4]:
 
         fig.update_layout(
 
-            mapbox=dict(
+            map=dict(
                 center=dict(
                     lat=20,
                     lon=10
